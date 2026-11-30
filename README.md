@@ -1,3 +1,7 @@
+> 이 저장소는 [Gyoogle의 기술 면접 자료](https://github.com/gyoogle/tech-interview-for-developer)를 포크한 학습용 저장소입니다. 컴퓨터 과학, 자료구조·알고리즘, 프로그래밍 언어와 면접 질문을 다루는 원본 자료를 참고할 수 있습니다.
+
+---
+
 # tech-interview-for-developer
 
 [![Since](https://img.shields.io/badge/since-2019.03.01-333333.svg?style=flat-square)](https://gyoogle.github.io)
